@@ -1,0 +1,53 @@
+.sidebar{
+    display: block;
+    height: 100vh;
+    width: 250px;
+    padding: 10px;
+    background: black;
+    visibility: hidden;
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    z-index: 2;
+    transform: translateX(-100%);
+    transition: transform 0.5s ease, visibility 0.5s ease;
+}
+
+.nav-header{
+    font-family: Arial, sans-serif;
+    color: white;
+    
+}
+
+.sidebar nav{
+    font-family: Arial, sans-serif;
+    display: block;
+}
+
+.sidebar a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    margin: 5px;
+    color: white;
+}
+
+.sidebar a:hover{
+    border: none;
+    background: white;
+    border-radius: 5px;
+    color: black;
+}
+
+.open.sidebar{
+    transform: translateX(0);
+    visibility: visible;
+}
+
+.overlay{
+    position: fixed;
+    inset: 0;
+    background: hsl(0, 0%, 0%, 0.5);
+    z-index: 1;
+}

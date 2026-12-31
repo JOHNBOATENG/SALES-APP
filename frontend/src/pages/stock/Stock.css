@@ -1,0 +1,67 @@
+.page-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.page-header h1{
+    font-family: Arial, sans-serif;
+    font-weight: 800;
+}
+
+.page-header button{
+    padding: 14px 22px;
+    border: none;
+    background: hsla(234, 82%, 45%, 0.929);
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    transition: background 0.2s, transform 0.15s;
+}
+
+.stocks{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 64px;
+    margin-bottom: 20px;
+}
+
+.stocks strong{
+    display: block;
+    font-size: 3rem;
+    line-height: 1.1;
+    font-family: Arial, sans-serif;
+}
+
+.stocks span{
+    font-family: Arial, sans-serif;
+    color: rgb(71, 69, 69);
+}
+
+.table-box table{
+    width: 100%;
+    padding: 16px 24px;
+    border-collapse: separate;
+    border-spacing: 0;
+    text-align: left;
+    font-family: Arial, sans-serif;
+}
+
+.table-box th{
+    padding: 20px 22px;
+    border-bottom: 2px solid black
+}
+
+.table-box td{
+    padding: 20px 22px;
+    border-bottom: 1px solid rgb(128, 123, 123)
+}
+
+.low-btn{
+    color: white;
+    background: red;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 3px;
+}

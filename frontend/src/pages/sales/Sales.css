@@ -1,0 +1,67 @@
+form{
+    border: 1px solid black;
+    max-width: 50%;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: rgb(227, 230, 218);
+    border-radius: 10px;
+    border: none;
+}
+
+label{
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 20px;
+}
+
+.total{
+    display: flex;
+    justify-content: space-between;
+}
+
+button{
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+}
+
+select{
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+input{
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+table{
+    width: 100%;
+    border-spacing: 0;
+}
+
+table thead tr th{
+    border-bottom: 1px solid black;
+}
+
+.sales-table{
+    width: 50%;
+    display: block;
+    margin: 0 auto;
+
+}
+
+.sales-table h2{
+    margin-top: 3rem;;
+}
+
+.sales{
+    display: flex;
+}

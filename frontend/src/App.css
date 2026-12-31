@@ -1,4 +1,9 @@
-body{
-  align-items: center;
-  justify-content: center;
+.content{
+    display: flex;
+    height: 100vh;
+}
+
+.side-page{
+  flex: 1;
+  height: 100vh;
 }
