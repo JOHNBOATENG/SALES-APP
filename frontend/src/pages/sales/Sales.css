@@ -1,10 +1,16 @@
+.sales{
+    display: flex;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
 form{
     border: 1px solid black;
-    max-width: 50%;
+    min-width: 40%;
     margin: 0 auto;
     padding: 20px;
     font-family: Arial, sans-serif;
-    background: rgb(227, 230, 218);
+    background: rgba(167, 164, 164, 0.307);
     border-radius: 10px;
     border: none;
 }
@@ -62,6 +68,37 @@ table thead tr th{
     margin-top: 3rem;;
 }
 
-.sales{
-    display: flex;
+tbody{
+    text-align: center;
+}
+
+.sumTotal{
+    font-weight: bolder;
+    margin-top: 20px;
+}
+
+.sales-table tbody tr:not(:last-child) td {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 15px;
+}
+
+.no-sales {
+  position: fixed;
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: gray;
+}
+
+@media(max-width: 768px){
+    .sales{
+    display: block;
+    margin-top: 50px;
+}
+.sales-table{
+    width: 100%;
+    display: block;
+    margin: 0 auto;
+
+}
 }
